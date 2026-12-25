@@ -1,0 +1,15 @@
+{
+  "name": "cannbot-chat-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Loopback-only CANNBot proxy for Chat Completions clients",
+  "engines": {
+    "node": ">=22.18.0 <23 || >=24"
+  },
+  "scripts": {
+    "test": "node --test test/proxy.test.mjs",
+    "start": "node --use-system-ca start.mjs"
+  }
+}
